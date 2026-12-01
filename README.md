@@ -18,3 +18,5 @@ URL esperada: https://28samu.github.io/
 - `script.js`: menú móvil y año del pie de página.
 
 Los gráficos de proyectos incluidos son representaciones CSS ilustrativas, no capturas reales de las aplicaciones.
+
+![Revisar HTML](https://github.com/28samu/28samu.github.io/actions/workflows/revisar.yml/badge.svg)
