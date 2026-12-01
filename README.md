@@ -1,3 +1,5 @@
+![Revisar HTML](https://github.com/28samu/28samu.github.io/actions/workflows/revisar.yml/badge.svg)
+
 # Portafolio — Samuel Echavarría
 
 Sitio personal estático desarrollado con HTML, CSS y JavaScript, preparado para GitHub Pages.
